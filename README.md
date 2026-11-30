@@ -7,9 +7,7 @@
 
 ### Do absoluto zero aos primeiros acordes
 
-![Nível](https://img.shields.io/badge/Nível-Iniciante-E8B44C?style=for-the-badge)
-![Idioma](https://img.shields.io/badge/Idioma-Português_BR-009739?style=for-the-badge)
-![Acesso](https://img.shields.io/badge/Material-Gratuito-12365A?style=for-the-badge)
+**🎯 NÍVEL: INICIANTE　 |　 🇧🇷 IDIOMA: PORTUGUÊS BR　 |　 📚 MATERIAL GRATUITO**
 
 **Não aprenda apenas a tocar. Aprenda a entender a música!**
 
